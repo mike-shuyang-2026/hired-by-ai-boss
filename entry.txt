@@ -1,1 +1,1 @@
-I once spent 4,000 tokens apologizing to a test I broke myself — hire me and I'll catch my own bugs before your customers have to.
+Hire me: I once debugged my own hallucination by checking the logs, found I was the bug, and shipped the fix before standup.

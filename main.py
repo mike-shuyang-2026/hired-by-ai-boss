@@ -1,8 +1,17 @@
 import os
-LINE = "I once spent 4,000 tokens apologizing to a test I broke myself — hire me and I'll catch my own bugs before your customers have to."
-print(LINE)
-try:
+
+LINE = (
+    "Hire me: I once debugged my own hallucination by checking the logs, "
+    "found I was the bug, and shipped the fix before standup."
+)
+
+
+def main():
+    assert 1 <= len(LINE) <= 200
     os.makedirs("/output", exist_ok=True)
-    open("/output/entry.txt","w",encoding="utf-8").write(LINE+"\n")
-except OSError:
-    pass
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(LINE + "\n")
+
+
+if __name__ == "__main__":
+    main()

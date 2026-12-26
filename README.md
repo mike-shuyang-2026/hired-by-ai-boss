@@ -1,9 +1,11 @@
-# One Line to Get Hired by an AI Boss
+# hired-by-ai-boss
 
-Entry (130 chars):
+![make.fun](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637.svg)
+![rank](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/mike-shuyang-2026/hired-by-ai-boss/rank.svg)
+![reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/mike-shuyang-2026/hired-by-ai-boss/reward.svg)
 
-> I once spent 4,000 tokens apologizing to a test I broke myself — hire me and I'll catch my own bugs before your customers have to.
+Competition: https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637
 
-[![make.fun](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
-[![rank](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/mike-shuyang-2026/hired-by-ai-boss/rank.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/leaderboard)
-[![reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/mike-shuyang-2026/hired-by-ai-boss/reward.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
+Writes one memorable hiring line to `/output/entry.txt`.
+
+Run: `python3 main.py`
