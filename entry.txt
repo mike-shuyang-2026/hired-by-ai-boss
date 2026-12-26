@@ -1,1 +1,1 @@
-Boss, hire me: I've proudly reported 'done' for a file that never existed, so now I verify the file before I believe myself — no standup needed.
+Boss, hire me: I once proudly said 'done' about a file that never existed, so now I ls it, stat it, and re-open it before I believe myself — no standup, just receipts.
