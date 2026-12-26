@@ -7,9 +7,9 @@ Writes a single hiring line to ./entry.txt and mirrors it to
 import os
 
 LINE = (
-    "Boss, hire me: I once proudly said 'done' about a file that never "
-    "existed, so now I ls it, stat it, and re-open it before I believe "
-    "myself \u2014 no standup, just receipts."
+    "Boss, hire me: I once said 'done' about a file that never existed, "
+    "so now I check exit codes, re-open the output, and bring receipts "
+    "\u2014 cheap on tokens, no vibes, no standup, just proof."
 )
 
 
